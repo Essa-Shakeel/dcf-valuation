@@ -1,0 +1,12 @@
+{
+  "features": [
+    "Ten-year free cash flow projection with separate growth rates for years 1 to 5 and 6 to 10",
+    "Gordon growth terminal value and the share of total value that sits in it",
+    "Enterprise value, equity value and value per share after net debt",
+    "Margin of safety against the current share price",
+    "5 by 5 sensitivity grid for discount rate and terminal growth",
+    "Warns when the discount rate is not above terminal growth"
+  ],
+  "how": "Free cash flow grows at the stage one rate for years 1 to 5 and the stage two rate for years 6 to 10, then `TV = FCF10 x (1 + g) / (r - g)` is added at year 10. Each year is discounted at `(1 + r)^t`. Equity value is enterprise value less net debt, and value per share is equity divided by shares outstanding.",
+  "topics": ["dcf", "valuation", "investing", "finance-tools", "canada"]
+}

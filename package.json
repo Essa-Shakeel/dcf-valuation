@@ -1,0 +1,14 @@
+{
+  "name": "dcf-valuation",
+  "version": "1.0.0",
+  "description": "Discounted cash flow value per share with a sensitivity table you can actually read.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/dcf-valuation/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
